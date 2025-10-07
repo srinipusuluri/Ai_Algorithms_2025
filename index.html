@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css">
+    <title>🧠 AI FOR ALL Serios - AI Algorithms Primer – Complete 2025 List (By Category)</title>
+</head>
+<body class="font-['Inter']">
+    <!-- Main container with gradient background -->
+    <div id="app" class="min-h-screen bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 transition-all duration-500">
+        <!-- Navbar -->
+        <nav class="bg-white/10 backdrop-blur-md shadow-lg sticky top-0 z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <!-- Logo and title -->
+                    <div class="flex items-center">
+                        <i class="fas fa-brain text-white text-2xl mr-3"></i>
+                        <h1 class="text-black text-xl sm:text-2xl font-bold">AI Algorithms 2025</h1>
+                    </div>
+                    <!-- Navbar actions (placeholder for future features) -->
+                    <div class="flex items-center space-x-4">
+                        <div class="relative">
+                            <input type="text" id="search-input" placeholder="Search algorithms..." class="hidden absolute right-0 top-0 w-64 px-3 py-1 rounded-lg bg-white/20 text-black placeholder-black/60 backdrop-blur-sm border border-white/30 focus:outline-none focus:ring-2 focus:ring-white/50 transition-all">
+                            <i id="search-icon" class="fas fa-search text-black text-lg cursor-pointer hover:scale-110 transition-transform"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main dashboard section -->
+        <main class="flex-1 py-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Algorithm categories as interactive cards -->
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" id="categories">
+                    <!-- Categories will be populated by JavaScript -->
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-white/10 backdrop-blur-md text-black py-6">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <!-- Footer text -->
+                    <div class="mb-4 md:mb-0">
+                        <p class="text-sm">© 2025 AI FOR ALL AI Algorithms Guide. Built with love for AI enthusiasts. by Srini Pusuluri</p>
+                    </div>
+                    <!-- Social icons -->
+                    <div class="flex space-x-4">
+                        <i class="fab fa-twitter text-black text-xl cursor-pointer hover:text-blue-300 transition-colors"></i>
+                        <i class="fab fa-github text-black text-xl cursor-pointer hover:text-gray-300 transition-colors"></i>
+                        <i class="fab fa-linkedin text-black text-xl cursor-pointer hover:text-blue-400 transition-colors"></i>
+                        <i class="fab fa-medium text-black text-xl cursor-pointer hover:text-green-400 transition-colors"></i>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript for interactivity -->
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "primers",
+  "version": "1.0.0",
+  "description": "A comprehensive, interactive web application showcasing AI algorithms organized by categories. This educational resource provides descriptions, use cases, and quick links to learning resources for each algorithm.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
